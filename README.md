@@ -1,19 +1,44 @@
-<p align="center">
-	<h2 align="center">Welcome</h2>
-	<p align="center"><a href="https://github.com/hotline1337?tab=followers"><img src="https://img.shields.io/github/followers/hotline1337?style=for-the-badge" alt="mtfy's GitHub Followers" title="hotline1337's GitHub Followers"></a> <a href="#"><img src="https://img.shields.io/github/stars/hotline1337?style=for-the-badge" alt="hotline1337's GitHub Stars" title="hotline1337's GitHub Stars"></a>
-	</p>
-</p>
-
-<p align="center">I am a <a href="https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-solutions-architect/?practice-assessment-type=certification">Cyber AI Solutions Architect</a> with a strong interest in reverse engineering and cybersecurity. I am a graduate of <a href="https://www.wikiwand.com/en/articles/University_of_Warsaw">University of Warsaw</a>, where I obtained a <a href="https://www.wikiwand.com/en/articles/Bachelor%27s_degree">bachelor's degree</a> in <a href="https://www.wikiwand.com/en/articles/Computer_science">computer science</a> and <a href="https://www.wikiwand.com/en/articles/Computer_security">cybersecurity</a>. Throughout my career, I have been intensely passionate about the complex processes involved in <a href="https://www.wikiwand.com/en/articles/Reverse_engineering">reverse engineering</a> and <a href="https://www.wikiwand.com/en/articles/Malware_analysis">malware analysis</a>. As a cybersecurity professional, I am committed to staying up-to-date with the latest developments in the field to protect computer systems from a broad range of threats. My expertise includes <a href="https://warditsecurity.com/vulnerability-identification/">vulnerability identification</a>, <a href="https://mediatum.ub.tum.de/doc/1328973/315175372248.pdf">attack pattern analysis</a>, and the development of effective cybersecurity strategies. My work in the cybersecurity community has taught me the importance of meticulous attention to detail, a thorough understanding of cybersecurity principles, and maintaining my composure under pressure. My areas of specialization include <a href="https://www.wikiwand.com/en/articles/Network_security">network security</a>, <a href="https://www.wikiwand.com/en/articles/Penetration_test">penetration testing</a>, and <a href="https://www.wikiwand.com/en/articles/Incident_management">incident response</a>. As a <a href="https://www.cisa.gov/careers/work-rolessystem-administrator">cybersecurity system administration specialist</a>, I approach every project with the utmost seriousness and dedication. I am committed to ensuring that all systems under my care are secure and well-protected, and I take great pride in helping organizations stay safe from malicious actors.
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&height=50&lines=Greetings%2C+I'm+hotline1337;Low-Level+%26+Systems+Developer;Reverse+Engineering+%26+Security;CS+%26+Cybersec+%40+University+of+Warsaw" alt="Typing SVG" />
+</div>
 
 <p align="center">
-	<a href="https://github.com/hotline1337"><img src="https://github-readme-stats.vercel.app/api?username=hotline1337&theme=tokyonight&hide=prs,issues&count_private=true" title="hotline1337's GitHub Statistics" alt="hotline1337's GitHub Statistics"></a> <a href="https://github.com/hotline1337"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hotline1337&&theme=tokyonight&layout=compact" title="hotline1337's Most Used Languages" alt="hotline1337's Most Used Languages"></a>
+  <a href="https://github.com/hotline1337"><img src="https://img.shields.io/github/followers/hotline1337?style=for-the-badge&logo=github&color=7aa2f7&logoColor=fff&labelColor=161b22" alt="Followers" /></a>
+  <a href="mailto:denuvo@tuta.io"><img src="https://img.shields.io/badge/Email-denuvo%40tuta.io-7dcfff?style=for-the-badge&logo=tutanota&logoColor=fff&labelColor=161b22" alt="Email" /></a>
+  <a href="https://dsc.gg/shellcode"><img src="https://img.shields.io/badge/Discord-metamorphosis-70a5fd?style=for-the-badge&logo=discord&logoColor=fff&labelColor=161b22" alt="Discord" /></a>
 </p>
 
-<p>
-	<h3>Socials</h3>
-	<ul>
-		<li>Email <a href="mailto:denuvo@tuta.io">denuvo@tuta.io</a></li>
-		<li>Discord <a href="https://dsc.gg/shellcode">metamorphosis™</a></li>
-	</ul>
+<br />
+
+### ⚡ About Me
+
+Graduate of **Computer Science & Cybersecurity** at the **University of Warsaw**. Passionate about low-level development, security research, and understanding binaries down to the metal.
+
+- 🔍 **Focus:** Reverse Engineering, Malware Analysis, Binary Exploitation.
+- ⚙️ **Engineering:** Low-level C/C++ systems, OS internals, custom Linux tooling.
+- 🐧 **System:** Arch / CachyOS power-user, kernel tuning, custom build setups.
+
+### 🛠️ Arsenal & Tech Stack
+
+**Languages & Core**  
+![C](https://img.shields.io/badge/C-161b22?style=flat-square&logo=c&logoColor=7aa2f7)
+![C++](https://img.shields.io/badge/C++-161b22?style=flat-square&logo=cplusplus&logoColor=7aa2f7)
+![Assembly](https://img.shields.io/badge/x86__64_Assembly-161b22?style=flat-square&logo=gnubash&logoColor=7aa2f7)
+![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=7aa2f7)
+![Bash](https://img.shields.io/badge/Bash-161b22?style=flat-square&logo=gnubash&logoColor=7aa2f7)
+
+**Security & Tools**  
+![Ghidra](https://img.shields.io/badge/Ghidra-161b22?style=flat-square&logo=ghidra&logoColor=7aa2f7)
+![GDB](https://img.shields.io/badge/GDB-161b22?style=flat-square&logo=gnu&logoColor=7aa2f7)
+![Wireshark](https://img.shields.io/badge/Wireshark-161b22?style=flat-square&logo=wireshark&logoColor=7aa2f7)
+![Linux](https://img.shields.io/badge/Arch%20%2F%20CachyOS-161b22?style=flat-square&logo=archlinux&logoColor=7aa2f7)
+![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=7aa2f7)
+
+<br />
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hotline1337&theme=tokyonight&hide_border=true" alt="Streak" />
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hotline1337&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
 </p>
