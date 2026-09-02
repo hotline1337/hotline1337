@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/hotline1337"><img src="https://img.shields.io/github/followers/hotline1337?style=for-the-badge&logo=github&color=7aa2f7&logoColor=fff&labelColor=161b22" alt="Followers" /></a>
-  <a href="mailto:denuvo@tuta.io"><img src="https://img.shields.io/badge/Email-denuvo%40tuta.io-7dcfff?style=for-the-badge&logo=tutanota&logoColor=fff&labelColor=161b22" alt="Email" /></a>
+  <a href="mailto:32012110+hotline1337@users.noreply.github.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-7dcfff?style=for-the-badge&logo=tutanota&logoColor=fff&labelColor=161b22" alt="Email" /></a>
   <a href="https://dsc.gg/shellcode"><img src="https://img.shields.io/badge/Discord-metamorphosis-70a5fd?style=for-the-badge&logo=discord&logoColor=fff&labelColor=161b22" alt="Discord" /></a>
 </p>
 
