@@ -23,16 +23,20 @@ Graduate of **Computer Science & Cybersecurity** at the **University of Warsaw**
 **Languages & Core**  
 ![C](https://img.shields.io/badge/C-161b22?style=flat-square&logo=c&logoColor=7aa2f7)
 ![C++](https://img.shields.io/badge/C++-161b22?style=flat-square&logo=cplusplus&logoColor=7aa2f7)
+![Rust](https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=7aa2f7)
 ![Assembly](https://img.shields.io/badge/x86__64_Assembly-161b22?style=flat-square&logo=gnubash&logoColor=7aa2f7)
 ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=7aa2f7)
 ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=7aa2f7)
 ![Bash](https://img.shields.io/badge/Bash-161b22?style=flat-square&logo=gnubash&logoColor=7aa2f7)
 
 **Security & Tools**  
-![IDA Pro](https://img.shields.io/badge/Hex--Rays%20IDA%20Pro-161b22?style=flat-square&logoColor=7aa2f7)
+![IDA Pro](https://img.shields.io/badge/Hex--Rays%20IDA%20Pro-161b22?style=flat-square&logo=codesandbox&logoColor=7aa2f7)
 ![GDB](https://img.shields.io/badge/GDB-161b22?style=flat-square&logo=gnu&logoColor=7aa2f7)
 ![Linux](https://img.shields.io/badge/Arch%20%2F%20CachyOS-161b22?style=flat-square&logo=archlinux&logoColor=7aa2f7)
 ![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=7aa2f7)
+
+**Cloud**  
+![Oracle Cloud](https://custom-icon-badges.demolab.com/badge/Oracle%20Cloud-161b22?style=flat-square&logo=oracle&logoColor=7aa2f7)
 
 <br />
 
@@ -40,5 +44,5 @@ Graduate of **Computer Science & Cybersecurity** at the **University of Warsaw**
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=hotline1337&theme=tokyonight&hide_border=true" alt="Streak" />
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hotline1337&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hotline1337&theme=tokyonight&hide_border=true&layout=compact" alt="Most Used Languages"/>
 </p>
